@@ -1,0 +1,27 @@
+{
+  "case_id": "GAME-01",
+  "version": "annotations-v1",
+  "source_kind": "teaching_frames",
+  "image": "../assets/GAME-01-frames-v1.png",
+  "sha256": "2609bf2a4ba71f3f1bd937cd0f8fe522cc8d26ac6a3d98ea6d6ebbe6498d7ee2",
+  "frames": [
+    {
+      "t": 484,
+      "wave": "approaching",
+      "ally": "river",
+      "enemy": "unseen"
+    },
+    {
+      "t": 488,
+      "wave": "approaching",
+      "ally": "river",
+      "enemy": "unseen"
+    },
+    {
+      "t": 492,
+      "wave": "near_tower",
+      "ally": "river",
+      "enemy": "unseen"
+    }
+  ]
+}
